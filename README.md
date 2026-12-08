@@ -1,11 +1,13 @@
 # Vehicle API
 
+[![tests](https://github.com/NathanChung4/vehicle-api/actions/workflows/tests.yml/badge.svg)](https://github.com/NathanChung4/vehicle-api/actions/workflows/tests.yml)
+
 A small web service for creating, reading, updating and deleting vehicles, stored in SQLite.
 Built with Python, FastAPI and Pydantic; tested with pytest.
 
 ## Run it
 
-Needs Python 3.10 or newer.
+Needs Python 3.11 or newer.
 
 ```bash
 python3 -m venv .venv
@@ -25,6 +27,8 @@ pytest
 ```
 
 Each test gets its own empty database in a temporary folder, so tests never touch `vehicles.db` and can run in any order.
+
+GitHub Actions runs the same suite on every push and pull request, on Python 3.11 and 3.13 (`.github/workflows/tests.yml`).
 
 ## API
 
